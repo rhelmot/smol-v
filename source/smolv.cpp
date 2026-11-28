@@ -3,6 +3,8 @@
 // no warranty implied; use at your own risk
 
 #include "smolv.h"
+#include <stdio.h>
+#include <string.h>
 #include <stdint.h>
 #include <vector>
 #include <algorithm>
